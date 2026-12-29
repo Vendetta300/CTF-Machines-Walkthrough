@@ -1,8 +1,34 @@
 # TryHackMe — 0day
 
-A practical walkthrough of the **0day** TryHackMe room, documenting reconnaissance, initial access through **Shellshock (CVE-2014-6271)**, and privilege escalation using **CVE-2015-1328**.
+## Machine Information
 
-> **Disclaimer:** This write-up is for the authorized TryHackMe lab environment and educational purposes only. Do not run these techniques against systems you do not own or have explicit permission to test.
+| Property | Details |
+|---|---|
+| Platform | TryHackMe |
+| Machine | 0day |
+| Difficulty | Easy |
+| Operating System | Linux (Ubuntu) |
+| Machine Type | Boot2Root |
+| Primary Services | SSH, HTTP |
+| Main Vulnerabilities | Shellshock (CVE-2014-6271), OverlayFS |
+| Access | Remote Code Execution → Privilege Escalation |
+
+### Scope
+
+The assessment focuses on identifying and exploiting vulnerabilities in an outdated Linux environment. The attack surface includes web server enumeration, CGI functionality, remote command execution, and local privilege escalation.
+
+### Objectives
+
+- Perform network reconnaissance and service enumeration.
+- Identify exposed web directories and application functionality.
+- Exploit the Shellshock vulnerability to obtain initial access.
+- Enumerate the compromised Linux environment.
+- Exploit a local privilege escalation vulnerability to obtain root access.
+- Retrieve the user and root flags.
+
+### Skills & Tools
+
+`Nmap` · `Gobuster` · `Nikto` · `Netcat` · `LinPEAS` · `GCC` · `Linux Exploitation`
 
 ## Overview
 
