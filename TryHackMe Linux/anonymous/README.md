@@ -1,5 +1,7 @@
 # TryHackMe — Anonymous
+A walkthrough of the **Anonymous** room on TryHackMe, covering network reconnaissance, FTP and SMB enumeration, exploitation of anonymous FTP access, abuse of writable scheduled scripts to obtain an initial reverse shell, and SUID-based privilege escalation to gain root access.
 
+> **Disclaimer:** This write-up is for the intentionally vulnerable TryHackMe lab only. Perform testing only against systems you own or have explicit permission to assess. Target addresses and credentials are lab-specific and should not be reused elsewhere.
 ## Machine Information
 
 | Property | Details |
