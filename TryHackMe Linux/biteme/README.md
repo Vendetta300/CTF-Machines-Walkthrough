@@ -1,8 +1,5 @@
 # Biteme — TryHackMe Walkthrough
 
-> **Platform:** TryHackMe  
-> **Room:** Biteme  
-> **Difficulty / OS / target address:** Not specified in the source notes.  
 > **Scope:** This walkthrough documents the enumeration, web application weaknesses, authentication bypass, SSH access, and privilege escalation observed in the lab.
 
 ## Table of contents
