@@ -1,6 +1,42 @@
 # Biteme — TryHackMe Walkthrough
 
-> **Scope:** This walkthrough documents the enumeration, web application weaknesses, authentication bypass, SSH access, and privilege escalation observed in the lab.
+## Machine Information
+
+| Property | Details |
+|---|---|
+| Platform | TryHackMe |
+| Machine | Biteme |
+| Difficulty | Medium |
+| Operating System | Linux (Ubuntu-based; exact release unconfirmed) |
+| Machine Type | Boot2Root |
+| Primary Services | HTTP, SSH |
+| Main Vulnerabilities | PHP Source Disclosure, Weak Authentication Logic, Insufficient MFA Protection, Arbitrary File Read, Fail2ban Misconfiguration |
+| Access | Web Application → SSH → Privilege Escalation |
+
+### Scope
+
+The assessment focuses on identifying weaknesses in a PHP-based web application and its authentication mechanisms, followed by exploitation of local Linux privilege escalation opportunities.
+
+The attack surface includes exposed PHP source code, weak password validation, insufficient MFA rate limiting, arbitrary file access, SSH private key recovery, and misconfigured Fail2ban permissions.
+
+### Objectives
+
+- Perform network reconnaissance and web directory enumeration.
+- Identify obfuscated JavaScript and analyze application functionality.
+- Discover exposed PHP source files and investigate authentication logic.
+- Identify weaknesses in username encoding and password validation.
+- Generate password candidates based on the application's MD5 validation logic.
+- Enumerate the four-digit MFA verification code.
+- Access the application and identify arbitrary file disclosure functionality.
+- Extract an SSH private key and recover its passphrase using John the Ripper.
+- Obtain SSH access to the target machine.
+- Enumerate sudo permissions and identify the Fail2ban misconfiguration.
+- Exploit the misconfiguration to obtain root access.
+- Retrieve the user and root flags.
+
+### Skills & Tools
+
+`Nmap` · `Gobuster` · `de4js` · `Burp Suite` · `Python` · `MD5` · `John the Ripper` · `SSH` · `Hydra` · `Fail2ban` · `Linux Privilege Escalation`
 
 ## Table of contents
 
