@@ -1,5 +1,7 @@
 # Biteme — TryHackMe Walkthrough
+A walkthrough of the **Biteme** room on TryHackMe, covering network reconnaissance, PHP source code disclosure, authentication logic analysis, password candidate generation, MFA enumeration, SSH private key extraction and passphrase cracking, followed by privilege escalation through a misconfigured Fail2ban service.
 
+> **Disclaimer:** This write-up is for the intentionally vulnerable TryHackMe lab only. Perform testing only against systems you own or have explicit permission to assess. Target addresses, credentials, and recovered keys are lab-specific and should not be reused elsewhere.
 ## Machine Information
 
 | Property | Details |
