@@ -1,8 +1,36 @@
 # TryHackMe — Anonymous
 
-A walkthrough of the **Anonymous** room on [TryHackMe](https://tryhackme.com/room/anonymous), documenting service enumeration, anonymous FTP access, exploitation of a writable scheduled script, and privilege escalation through a SUID-enabled `env` binary.
+## Machine Information
 
-> **Scope:** This write-up is for the authorized TryHackMe lab machine only. Target addresses and attacker addresses are lab-specific and may change when the room is restarted. Replace all placeholders with values from your own VPN session.
+| Property | Details |
+|---|---|
+| Platform | TryHackMe |
+| Machine | Anonymous |
+| Difficulty | Easy |
+| Operating System | Linux (Ubuntu) |
+| Machine Type | Boot2Root |
+| Primary Services | FTP, SSH, SMB |
+| Main Vulnerabilities | Anonymous FTP Access, Writable Scheduled Scripts, SUID Misconfiguration |
+| Access | FTP → Reverse Shell → Privilege Escalation |
+
+### Scope
+
+The assessment focuses on identifying insecure file-sharing configurations and weaknesses in local Linux permissions. The attack surface includes anonymous FTP access, exposed SMB services, writable scripts, and improperly configured SUID binaries.
+
+### Objectives
+
+- Perform network reconnaissance and service enumeration.
+- Identify and access anonymously accessible FTP resources.
+- Enumerate available files and shared directories.
+- Identify writable scripts executed by scheduled tasks.
+- Modify the script to obtain an initial reverse shell.
+- Enumerate local permissions and SUID binaries.
+- Exploit an insecure SUID configuration to obtain root access.
+- Retrieve the user and root flags.
+
+### Skills & Tools
+
+`Nmap` · `FTP` · `SMB` · `Netcat` · `Linux Enumeration` · `SUID Exploitation` · `GTFOBins`
 
 ## Table of contents
 
