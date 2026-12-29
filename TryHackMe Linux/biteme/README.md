@@ -1,16 +1,22 @@
 # Biteme — TryHackMe Walkthrough
 
-> **Platform:** TryHackMe  
-> **Room:** [Biteme](https://tryhackme.com/room/biteme)  
-> **Difficulty:** **Medium**  
-> **Target OS:** **Linux — Ubuntu** (the Nmap output identifies Ubuntu; the OpenSSH banner is consistent with an Ubuntu 18.04-era system, but the exact release is not independently confirmed here)  
-> **Machine type:** Deployable boot-to-root Linux VM  
-> **Scope:** The single Biteme lab VM assigned by TryHackMe for the active session. The observed attack surface includes SSH (22/tcp) and HTTP (80/tcp), plus the web application's discovered console and PHP source files. The AttackBox, TryHackMe platform infrastructure, and unrelated hosts or networks are out of scope.
-
 A walkthrough of the **Biteme** room on TryHackMe, covering network reconnaissance, PHP source code disclosure, authentication logic analysis, password candidate generation, MFA enumeration, SSH private key extraction and passphrase cracking, followed by privilege escalation through a misconfigured Fail2ban service.
 
 > **Disclaimer:** This write-up is for the intentionally vulnerable TryHackMe lab only. Perform testing only against systems you own or have explicit permission to assess. Target addresses, credentials, and recovered keys are lab-specific and should not be reused elsewhere.
+## Machine Information
 
+| Property | Details |
+|---|---|
+| Platform | TryHackMe |
+| Machine | Biteme |
+| Difficulty | Medium |
+| Operating System | Linux (Ubuntu-based, exact version unconfirmed) |
+| Machine Type | Boot2Root |
+| Primary Services | HTTP, SSH |
+| Main Vulnerabilities | PHP Source Disclosure, Weak Authentication Logic, Insufficient MFA Protection, Arbitrary File Read, Fail2ban Misconfiguration |
+| Initial Access | Web Application |
+| Privilege Escalation | Fail2ban Service Misconfiguration |
+| Final Access | Root |
 ## Table of contents
 
 - [Overview](#overview)
