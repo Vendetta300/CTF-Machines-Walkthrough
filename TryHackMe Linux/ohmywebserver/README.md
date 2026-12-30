@@ -10,7 +10,7 @@ A walkthrough of the **OhMyWebServer** room on TryHackMe, covering network recon
 |---|---|
 | Platform | TryHackMe |
 | Machine | OhMyWebServer |
-| Difficulty | Not specified in the supplied report |
+| Difficulty | Medium |
 | Operating System | Linux (the report does not establish an exact distribution/version) |
 | Machine Type | Boot2Root / multi-host internal pivot |
 | Primary Services | SSH (22), HTTP (80) |
