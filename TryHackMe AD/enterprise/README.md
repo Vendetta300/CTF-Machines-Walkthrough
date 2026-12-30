@@ -276,12 +276,12 @@ Once the RDP session is established, the report opens a command prompt and retri
 
 The screenshot shows the command prompt and user-context evidence. The flag value is intentionally not repeated in the README text.
 
-![Enterprise walkthrough evidence 13](assets/enterprise-stage-13.png)
+
 
 ## Windows Privilege Escalation
 
 ### 11. Transfer and Run WinPEAS
-
+![Enterprise walkthrough evidence 13](assets/enterprise-stage-13.png)
 The report transfers `winPEASx64.exe` to the target and runs it to enumerate local privilege-escalation opportunities.
 
 A typical file-transfer workflow is to host the executable from the attacking machine:
