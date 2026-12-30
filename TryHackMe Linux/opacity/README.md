@@ -350,6 +350,7 @@ Use the exact paths and permissions observed in the lab. The key condition is th
 The next screenshot records the removal of the original include and placement of the replacement file.
 
 ![Opacity walkthrough evidence 22](assets/opacity-stage-22.png)
+![Opacity walkthrough evidence 23](assets/opacity-stage-23.png)
 
 ### 15. Verify Root Access and Retrieve the Proof
 
@@ -366,7 +367,7 @@ The final screenshot confirms a root shell and reads the proof file:
 cat /root/proof.txt
 ```
 
-![Opacity walkthrough evidence 23](assets/opacity-stage-23.png)
+
 
 ![Opacity walkthrough evidence 24](assets/opacity-stage-24.png)
 
